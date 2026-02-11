@@ -1,0 +1,8 @@
+services:
+  aria-updates:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - ./public:/usr/share/nginx/html:ro
+    restart: unless-stopped

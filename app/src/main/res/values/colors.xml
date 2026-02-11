@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ARIA Soft Violet Theme -->
+    <color name="aria_primary">#FF9F7AEA</color>
+    <color name="aria_primary_muted">#FF805AD5</color>
+    <color name="aria_accent">#FFB794F4</color>
+    
+    <color name="surface_dark">#FF121318</color>
+    <color name="surface_dark_elevated">#FF1A1B23</color>
+    <color name="surface_light">#FFFAFAFC</color>
+    
+    <color name="status_green">#FF68D391</color>
+    <color name="status_red">#FFFC8181</color>
+    <color name="status_yellow">#FFF6E05E</color>
+    
+    <!-- Icon colors -->
+    <color name="ic_launcher_background">#FF805AD5</color>
+</resources>

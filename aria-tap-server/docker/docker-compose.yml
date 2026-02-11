@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  ariatap:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ariatap
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount Obsidian vault (read-write for AI logs)
+      - ${VAULT_PATH:-/data/obsidian-vault}:/vault
+    environment:
+      - ARIATAP_VAULT_PATH=/vault
+      - ARIATAP_HA_URL=${HA_URL:-http://homeassistant.local:8123}
+      - ARIATAP_HA_TOKEN=${HA_TOKEN}
+      - ARIATAP_ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - ARIATAP_MOBILE_DEVICE_ID=${MOBILE_DEVICE_ID:-mobile_app_pixel_8}
+      - ARIATAP_DEBUG=${DEBUG:-false}
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

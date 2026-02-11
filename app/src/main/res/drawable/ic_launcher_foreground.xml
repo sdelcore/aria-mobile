@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- ARIA Icon: Stylized "A" with waveform accent -->
+    <!-- Safe zone: 72dp centered (18-90 on each axis) -->
+    
+    <!-- Main "A" letterform -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M54,24
+            L32,80
+            L40,80
+            L45,67
+            L63,67
+            L68,80
+            L76,80
+            L54,24
+            Z
+            M48,59
+            L54,42
+            L60,59
+            Z"/>
+    
+    <!-- Audio waveform accents - softer color -->
+    <path
+        android:fillColor="#E9D8FD"
+        android:pathData="
+            M30,54
+            Q32,48 34,54
+            Q36,60 38,54"/>
+    
+    <path
+        android:fillColor="#E9D8FD"
+        android:pathData="
+            M70,54
+            Q72,48 74,54
+            Q76,60 78,54"/>
+    
+    <!-- Subtle pulse rings - lighter and more transparent -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E9D8FD"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.4"
+        android:pathData="M54,52 m-38,0 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0"/>
+    
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E9D8FD"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.25"
+        android:pathData="M54,52 m-44,0 a44,44 0 1,0 88,0 a44,44 0 1,0 -88,0"/>
+
+</vector>

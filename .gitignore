@@ -1,0 +1,42 @@
+# Nix/direnv
+.direnv/
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Kotlin
+.kotlin/
+
+# Secrets & local config
+.env
+!.env.example
+
+# Keystores
+*.keystore
+*.jks
+
+# Generated at build time from .env
+app/src/main/res/xml/network_security_config.xml
+
+# Generated build artifacts
+update-server/public/manifest.json
+update-server/public/aria.apk
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/plans/
+.claude/memory/
